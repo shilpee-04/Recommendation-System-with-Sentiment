@@ -74,30 +74,30 @@ Random Forest is the collection of many decision trees where at each candidate s
 Logistic Regression is one of the effective model for linear classification problems. Logistic regression provides the weights of each features that are responsible for discriminating each class.
 
 Below are the word cloud visualization for IMDB datasets using Random Forest and Logistic Regression.
-<img src="figs/wordcloud/wordcloudafterclassifier.png" width="200">
+<img src="reports/wordcloud/wordcloudafterclassifier.png" width="200">
 
 **Important words for sentiment classification.**
 
-<img src="figs/wordcloud/wordcloudLogRegressionPos.png" width="200">
+<img src="reports/wordcloud/wordcloudLogRegressionPos.png" width="200">
 
 **Important words for positive class.**
 
-<img src="figs/wordcloud/wordcloudLogRegressionNeg.png" width="200">
+<img src="reports/wordcloud/wordcloudLogRegressionNeg.png" width="200">
 
 **Important words for negative class.**
 
 
 Below are the word cloud visualization for twitter using Logistic Regression.
 
-<img src="figs/wordcloudTwitter/neturalBalanced.png" width="200">
+<img src="reports/wordcloudTwitter/neturalBalanced.png" width="200">
 
 **Important words for neutral class.**
 
-<img src="figs/wordcloudTwitter/pleasantBalanced.png" width="200">
+<img src="reports/wordcloudTwitter/pleasantBalanced.png" width="200">
 
 **Important words for pleasant class.**
 
-<img src="figs/wordcloudTwitter/unpleasantBalanced.png" width="200">
+<img src="reports/wordcloudTwitter/unpleasantBalanced.png" width="200">
 
 **Important words for unpleasant class.**
 
