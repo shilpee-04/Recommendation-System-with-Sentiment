@@ -1,4 +1,4 @@
-# NLP-Sentiment and Recommendation System (Final Project for EECS-731 Data Science)
+# Recommendation System with Sentiment Analysis
 
 
 Project Organization
@@ -18,7 +18,7 @@ Project Organization
     |   └── visualization_notebooks <- Visualization Notebooks
     ├── models                      <- Trained and serialized models, model predictions, or model summaries
     |   
-    ├── reports                     <- Generated analysis as HTML, PDF, LaTeX, etc.
+    ├── reports/figs                <- Generated analysis as HTML, PDF, LaTeX, etc.
     │   └── figures                 <- Generated graphics and figures to be used in reporting
 
 --------
@@ -46,14 +46,14 @@ Binary and Multi-class Sentiment Analysis System
 
 ### Used Datasets
 
-We have used two datasets for sentiment analysis task. 
+I used two datasets for sentiment analysis task. 
 
 <ul>
 <li>IMDB Reviews dataset with binary sentiment labels (Positive, Negative reviews) [3]</li>
 <li>Tweets dataset with 3-way sentiment labels (Pleasant, UnPleasant, Neutral) [5]</li>
 </ul>
 
-For the sentiment analysis part, we have used **two** approaches.
+For the sentiment analysis part, I used **two** approaches.
 <ul>
 <li> Machine learning approach
 <li> Deployed NLP Models
@@ -68,7 +68,7 @@ There are two models used for sentiment analysis and classification under normal
 </ul>
 
 #### Random Forest
-Random Forest is the collection of many decision trees where at each candidate split in the learning process, a random subset of the features is taken. We have used this techinque to see the overall important words for classification of sentiments.
+Random Forest is the collection of many decision trees where at each candidate split in the learning process, a random subset of the features is taken. I have used this techinque to see the overall important words for classification of sentiments.
 
 #### Logistic Regression
 Logistic Regression is one of the effective model for linear classification problems. Logistic regression provides the weights of each features that are responsible for discriminating each class.
@@ -104,7 +104,7 @@ Below are the word cloud visualization for twitter using Logistic Regression.
 
 ### Deployed NLP Models
 
-For sentiment analysis modeling, we have employed **three deep NLP** based models, as follows:
+For sentiment analysis modeling, I have employed **three deep NLP** based models, as follows:
 
 <ol>
 <li>Recurrent Neural Network (RNN) Based (aka The Baseline)</li>
@@ -113,7 +113,7 @@ For sentiment analysis modeling, we have employed **three deep NLP** based model
 </ol>
 
 
-Next, we briefly explain these three models and their training and evaluation details.
+Next, I will briefly explain these three models and their training and evaluation details.
 
 #### 1. Recurrent Neural Network (RNN) Based (aka The Baseline)
 
@@ -157,7 +157,7 @@ Their evaluation details are as follows:
 IMDB Reviews dataset Automated WordCloud Generation using NLP Models
 ------------
 
-Once we have the models trained and evaluated, here, we analyze and compare the **word cloud** for both sentiments (Positive, Negative) with the ground truth word cloud for both sentiments. Each two rows below shows the comparison of **ground truth word cloud and our three NLP models** respectively.
+Once I have the models trained and evaluated, here, we analyze and compare the **word cloud** for both sentiments (Positive, Negative) with the ground truth word cloud for both sentiments. Each two rows below shows the comparison of **ground truth word cloud and our three NLP models** respectively.
 
 #### Recurrent Neural Network (RNN) Based (aka The Baseline)
 
@@ -174,7 +174,7 @@ Once we have the models trained and evaluated, here, we analyze and compare the 
 NLP Models on Tweets Multi-class sentiment dataset
 ------------
 
-Tweets dataset is a **multi-class (3-way) sentiment tweets dataset** with 3 labels (Pleasant, UnPleasant, Neutral). **Since the AvgNet gave one of the best results, so to avoid redundancy, we only trained and evaluated AvgNet on Tweets dataset.** Following graphs show the AvgNet training loss and training accuracy graphs first on Tweets dataset.
+Tweets dataset is a **multi-class (3-way) sentiment tweets dataset** with 3 labels (Pleasant, UnPleasant, Neutral). **Since the AvgNet gave one of the best results, so to avoid redundancy, I only trained and evaluated AvgNet on Tweets dataset.** Following graphs show the AvgNet training loss and training accuracy graphs first on Tweets dataset.
 
 <img src="figs/train_graphs/model1_train_tweets.png" width="700">
 
@@ -187,13 +187,13 @@ Tweets dataset is a **multi-class (3-way) sentiment tweets dataset** with 3 labe
 Recommendation System
 ------------
 
-First, we scraped **omdbapi API** do derive more features for the recommendation system.
+First, I scraped **omdbapi API** do derive more features for the recommendation system.
 API link: http://www.omdbapi.com/
-**omdbapi API** is an open API, which provides a dataset of IMDB movies with numerous features. We have selected **genres** and **ratings** as these features made more sense than the features like - say **language**. As shown in the following diagram, it doesn't make much sense to select language as there are far more English movies as compared to other languages.
+**omdbapi API** is an open API, which provides a dataset of IMDB movies with numerous features. I have selected **genres** and **ratings** as these features made more sense than the features like - say **language**. As shown in the following diagram, it doesn't make much sense to select language as there are far more English movies as compared to other languages.
 
 <img src="figs/recommendation/languages.PNG" width="700">
 
-We used following three models for the movie recommendation system.
+I used the following three models for the movie recommendation system.
 
 <ul>
 <li>K-means clustering</li>
@@ -205,7 +205,7 @@ We used following three models for the movie recommendation system.
 Conclusion
 ------------
 
-We performed two different tasks during this project, Binary/Multi-class Sentiment Analysis and Movies Recommendation system. During seniment analysis task, we tried both conventional Machine Learning algorithms (Logistic Regression, Random Forest) as well as current state-of-the-art deep learning based NLP methods (RNN Baseline, AvgNet, CNet). We observed that both types of methods perform pretty effective with reasonable results and accuracy. Also, the automated wordcloud plots give valuable insights about the sentiment present in the used datasets. The automated sentiment extraction process from movie reviews or tweets can prove really helpful for businesses in improving their products based on customer's reviews and feedback with much efficiency and effectivness.
+I performed two different tasks during this project, Binary/Multi-class Sentiment Analysis and Movies Recommendation system. During seniment analysis task, I tried both conventional Machine Learning algorithms (Logistic Regression, Random Forest) as well as current state-of-the-art deep learning based NLP methods (RNN Baseline, AvgNet, CNet). I observed that both types of methods perform pretty effective with reasonable results and accuracy. Also, the automated wordcloud plots give valuable insights about the sentiment present in the used datasets. The automated sentiment extraction process from movie reviews or tweets can prove really helpful for businesses in improving their products based on customer's reviews and feedback with much efficiency and effectivness.
 
 
 References
